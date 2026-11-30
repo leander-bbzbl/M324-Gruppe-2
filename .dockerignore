@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/*.log
+.git
+.github
+.idea
+.vscode
+.env*
+**/.env*
+app/backend
+docs
