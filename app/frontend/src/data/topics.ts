@@ -6,10 +6,10 @@ export interface Topic {
 
 export const topics: Topic[] = [
   {
-    id: 'gym',
-    name: 'Gym',
+    id: 'lana-del-rey',
+    name: 'Lana Del Rey',
     description:
-      'Trainingspläne, Supplements und Fitness-Mythen. Weisst du wirklich, wovon du im Gym sprichst?',
+      'Songs, Alben und Lyrics. Weisst du wirklich, wovon du bei Lana Del Rey sprichst?',
   },
   {
     id: 'hypixel',
