@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.1.0...v1.2.0) (2026-11-30)
+
+
+### Features
+
+* add 10 hypixel questions for topic 2 ([9e402fd](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/9e402fd76ea747d8dde3e270986799420ea39b07))
+* add 10 hypixel questions for topic 2 ([7a5984c](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/7a5984c6c1edbd381f41cc28d0270f81a72283da))
+
 ## [1.1.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.0.0...v1.1.0) (2026-11-23)
 
 
