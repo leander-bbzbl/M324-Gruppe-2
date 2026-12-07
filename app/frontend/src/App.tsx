@@ -1,24 +1,20 @@
 import { useState } from 'react';
 import './App.css';
-import QuestionPage from './components/QuestionPage';
+import LanaQuiz from './components/LanaQuiz';
 import TopicCard from './components/TopicCard';
-import { exampleQuestion } from './data/questions';
 import { topics } from './data/topics';
 
 function App() {
   const [page, setPage] = useState<'start' | 'questions'>('start');
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
+  const lanaSelected = selectedTopicId === 'lana-del-rey';
 
-  const exampleTopic = topics.find(
-    (topic) => topic.id === exampleQuestion.topicId
-  );
-
-  if (page === 'questions') {
+  if (page === 'questions' && lanaSelected) {
     return (
-      <QuestionPage
-        question={exampleQuestion}
-        topicName={exampleTopic?.name ?? exampleQuestion.topicId}
-        onBack={() => setPage('start')}
+      <LanaQuiz
+        onBack={() => {
+          setPage('start');
+        }}
       />
     );
   }
@@ -40,6 +36,7 @@ function App() {
       <button
         type="button"
         className="text-button"
+        disabled={!lanaSelected}
         onClick={() => setPage('questions')}
       >
         Zur Fragen-Seite
