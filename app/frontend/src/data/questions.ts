@@ -316,3 +316,24 @@ export const lanaDelReyQuestions: LanaQuestion[] = [
     correctAnswerId: 'ldr10-d',
   },
 ];
+export const exampleQuestion: Question = {
+  id: 'gym-example',
+  topicId: 'gym',
+  text: 'Was bedeutet PR im Gym?',
+  answers: [
+    {
+      id: 'personal-record',
+      text: 'Personal Record, die persönliche Bestleistung',
+    },
+    {
+      id: 'protein-riegel',
+      text: 'Protein-Riegel, die Pflichtmahlzeit nach dem Training',
+    },
+    {
+      id: 'push-repeat',
+      text: 'Push Repeat, jede Übung zweimal hintereinander',
+    },
+    { id: 'pre-run', text: 'Pre-Run, das Aufwärmen auf dem Laufband' },
+  ],
+  correctAnswerId: 'personal-record',
+};
