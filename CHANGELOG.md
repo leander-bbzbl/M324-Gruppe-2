@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.2.0...v1.3.0) (2026-12-07)
+
+
+### Features
+
+* add 10 Lana Del Rey questions ([f173312](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/f1733125cf664b6319fea55995bb8455d96d7874))
+* **docker:** add multi-stage dockerfile for frontend ([8b1d151](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/8b1d151bf62de5e5cce71a5efc9a36f4370746a2))
+
 ## [1.2.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.1.0...v1.2.0) (2026-11-30)
 
 
