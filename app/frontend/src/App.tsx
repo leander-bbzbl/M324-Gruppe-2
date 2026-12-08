@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './App.css';
+import noLimitLarp from './assets/no-limit-to-the-larp.png';
 import LanaQuiz from './components/LanaQuiz';
 import TopicCard from './components/TopicCard';
 import { topics } from './data/topics';
@@ -20,9 +21,24 @@ function App() {
   }
 
   return (
-    <main>
-      <h1>Larpometer</h1>
-      <p>Vier Themen. Zehn Fragen. Wie viel Larp steckt in dir?</p>
+    <main className="start">
+      <div className="start-hero">
+        <header className="start-header">
+          <p className="kicker">Ungefähr wissenschaftlich</p>
+          <h1 className="brand">Larpometer</h1>
+          <p className="lede">
+            Vier Themen. Zehn Fragen. Wie viel Larp steckt in dir?
+          </p>
+        </header>
+        <figure className="poster">
+          <div className="poster-sheet">
+            <img
+              src={noLimitLarp}
+              alt="Basketballspieler mit herausgestreckter Zunge. Darunter steht: There's no limit to the Larp."
+            />
+          </div>
+        </figure>
+      </div>
       <section className="topic-grid" aria-label="Themen">
         {topics.map((topic) => (
           <TopicCard
