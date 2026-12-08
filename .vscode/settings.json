@@ -1,5 +1,13 @@
 {
   "python.defaultInterpreterPath": "${workspaceFolder}/app/backend/.venv",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "eslint.workingDirectories": [
+    { "directory": "app/frontend", "changeProcessCWD": true }
+  ],
   "[python]": {
     "editor.defaultFormatter": "charliermarsh.ruff",
     "editor.formatOnSave": true

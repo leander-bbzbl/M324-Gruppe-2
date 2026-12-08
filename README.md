@@ -73,11 +73,24 @@ Unter http://localhost:5173 erscheint die Startseite mit `Larpometer` und
 ### IDE und Linter
 
 In VS Code oder Cursor den Projektordner öffnen und die empfohlenen Erweiterungen
-aus `.vscode/extensions.json` installieren: **Python** und **Ruff**.
-Die Projekteinstellungen hinterlegen `app/backend/.venv` als Standard-Python-Umgebung
-und aktivieren die Python-Formatierung mit Ruff beim Speichern. Falls bereits ein
-anderer Interpreter gewählt ist, über `Python: Select Interpreter` zu
-`app/backend/.venv` wechseln.
+aus `.vscode/extensions.json` installieren: **Python**, **Ruff**, **ESLint** und
+**Prettier**. Die Projekteinstellungen hinterlegen `app/backend/.venv` als
+Standard-Python-Umgebung, formatieren Python mit Ruff und Frontend-Dateien mit
+Prettier. ESLint korrigiert beim Speichern, was sich automatisch beheben lässt.
+Falls bereits ein anderer Interpreter gewählt ist, über `Python: Select Interpreter`
+zu `app/backend/.venv` wechseln.
+
+Frontend-Prüfungen aus `app/frontend`:
+
+```bash
+npm run lint
+npm run lint:fix
+npm run format:check
+npm run format
+```
+
+ESLint läuft über `typescript-eslint`. Das Projekt kompiliert mit TypeScript 7,
+der Linter nutzt dafür die TypeScript-6-API aus `@typescript/typescript6`.
 
 Diese Prüfungen aus dem Projektordner ausführen:
 
@@ -85,5 +98,11 @@ Diese Prüfungen aus dem Projektordner ausführen:
 app/backend/.venv/bin/python -m ruff check app/backend
 app/backend/.venv/bin/python -m ruff format --check app/backend
 npm --prefix app/frontend run lint
+npm --prefix app/frontend run format:check
 npm --prefix app/frontend run build
 ```
+
+GitHub Actions führt `npm run lint` und `npm run format:check` bei jedem Push und
+Pull Request aus. Damit fehlerhafte Pull Requests nicht gemerged werden, muss der
+Check `Frontend lint and format` in den Branch-Protection-Rules von `main` als
+required stehen.
