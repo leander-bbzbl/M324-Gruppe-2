@@ -141,7 +141,7 @@ function LanaQuiz({ onBack }: LanaQuizProps) {
 
   return (
     <main>
-      <h1>Larpometer</h1>
+      <h1 className="brand">Larpometer</h1>
       <p>Lana Del Rey</p>
       <p className="question-progress">
         Frage {index + 1} von {lanaDelReyQuestions.length}
@@ -177,26 +177,32 @@ function LanaQuiz({ onBack }: LanaQuizProps) {
           Antwort gewählt.
         </p>
       )}
-      <button
-        type="button"
-        className="text-button"
-        disabled={!canContinue}
-        onClick={continueQuiz}
-      >
-        {isLast ? 'Zur Startseite' : 'Weiter'}
-      </button>
-      {isSongListQuestion(question) && !songReady && (
+      <div className="actions">
+        <button
+          type="button"
+          className="text-button"
+          disabled={!canContinue}
+          onClick={continueQuiz}
+        >
+          {isLast ? 'Zur Startseite' : 'Weiter'}
+        </button>
+        {isSongListQuestion(question) && !songReady && (
+          <button
+            type="button"
+            className="text-button secondary"
+            onClick={goNext}
+          >
+            Aufgeben
+          </button>
+        )}
         <button
           type="button"
           className="text-button secondary"
-          onClick={goNext}
+          onClick={onBack}
         >
-          Aufgeben
+          Abbrechen
         </button>
-      )}
-      <button type="button" className="text-button secondary" onClick={onBack}>
-        Abbrechen
-      </button>
+      </div>
     </main>
   );
 }
