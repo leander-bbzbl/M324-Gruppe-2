@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './App.css';
+import HypixelQuiz from './components/HypixelQuiz';
 import noLimitLarp from './assets/no-limit-to-the-larp.png';
 import LanaQuiz from './components/LanaQuiz';
 import TopicCard from './components/TopicCard';
@@ -9,6 +10,7 @@ function App() {
   const [page, setPage] = useState<'start' | 'questions'>('start');
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
   const lanaSelected = selectedTopicId === 'lana-del-rey';
+  const hypixelSelected = selectedTopicId === 'hypixel';
 
   if (page === 'questions' && lanaSelected) {
     return (
@@ -18,6 +20,10 @@ function App() {
         }}
       />
     );
+  }
+
+  if (page === 'questions' && hypixelSelected) {
+    return <HypixelQuiz onBack={() => setPage('start')} />;
   }
 
   return (
@@ -52,7 +58,7 @@ function App() {
       <button
         type="button"
         className="text-button"
-        disabled={!lanaSelected}
+        disabled={!lanaSelected && !hypixelSelected}
         onClick={() => setPage('questions')}
       >
         Zur Fragen-Seite
