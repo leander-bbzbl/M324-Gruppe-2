@@ -10,7 +10,8 @@
     "lint:fix": "node --require ./scripts/typescript-eslint-ts6.cjs ./node_modules/eslint/bin/eslint.js . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/**/*.test.ts"
   },
   "dependencies": {
     "react": "^19.3.1",
