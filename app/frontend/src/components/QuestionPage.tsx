@@ -12,7 +12,7 @@ function QuestionPage({ question, topicName, onBack }: QuestionPageProps) {
 
   return (
     <main>
-      <h1>Larpometer</h1>
+      <h1 className="brand">Larpometer</h1>
       <p>Beispiel-Frage zum Thema {topicName}</p>
       <section className="question" aria-label="Frage">
         <h2>{question.text}</h2>
