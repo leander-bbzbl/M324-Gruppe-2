@@ -154,6 +154,130 @@ export const lanaDelReyQuestions: LanaQuestion[] = [
     correctAnswerId: 'ldr10-d',
   },
 ];
+
+export const detectiveConanQuestions: Question[] = [
+  {
+    id: 'dc1',
+    topicId: 'detective-conan',
+    text: 'Wie lautet der richtige Name von Conan Edogawa?',
+    answers: [
+      { id: 'dc1-a', text: 'Heiji Hattori' },
+      { id: 'dc1-b', text: 'Kogoro Mori' },
+      { id: 'dc1-c', text: 'Shinichi Kudo' },
+      { id: 'dc1-d', text: 'Kaito Kuroba' },
+    ],
+    correctAnswerId: 'dc1-c',
+  },
+  {
+    id: 'dc2',
+    topicId: 'detective-conan',
+    text: 'Welches Gift verwandelt Shinichi Kudo in ein Kind?',
+    answers: [
+      { id: 'dc2-a', text: 'APTX 4869' },
+      { id: 'dc2-b', text: 'BTZX 1412' },
+      { id: 'dc2-c', text: 'APTX 1412' },
+      { id: 'dc2-d', text: 'KDZX 4869' },
+    ],
+    correctAnswerId: 'dc2-a',
+  },
+  {
+    id: 'dc3',
+    topicId: 'detective-conan',
+    text: 'Wie heisst Rans Vater, der als Privatdetektiv arbeitet?',
+    answers: [
+      { id: 'dc3-a', text: 'Heiji Hattori' },
+      { id: 'dc3-b', text: 'Juzo Megure' },
+      { id: 'dc3-c', text: 'Kogoro Mori' },
+      { id: 'dc3-d', text: 'Hiroshi Agasa' },
+    ],
+    correctAnswerId: 'dc3-c',
+  },
+  {
+    id: 'dc4',
+    topicId: 'detective-conan',
+    text: 'Wie lautet der richtige Name von Ai Haibara?',
+    answers: [
+      { id: 'dc4-a', text: 'Shiho Miyano' },
+      { id: 'dc4-b', text: 'Akemi Miyano' },
+      { id: 'dc4-c', text: 'Vermouth' },
+      { id: 'dc4-d', text: 'Ayumi Yoshida' },
+    ],
+    correctAnswerId: 'dc4-a',
+  },
+  {
+    id: 'dc5',
+    topicId: 'detective-conan',
+    text: 'Wer ist Kaito Kid?',
+    answers: [
+      { id: 'dc5-a', text: 'Ein Mitglied der Schwarzen Organisation' },
+      { id: 'dc5-b', text: 'Ein Meisterdieb, der sich gerne verkleidet' },
+      { id: 'dc5-c', text: 'Ein Polizist der Abteilung 1' },
+      { id: 'dc5-d', text: 'Ein Klassenkamerad von Conan' },
+    ],
+    correctAnswerId: 'dc5-b',
+  },
+  {
+    id: 'dc6',
+    topicId: 'detective-conan',
+    text: 'Welche Kinder gehören zu den Detective Boys?',
+    answers: [
+      { id: 'dc6-a', text: 'Ran, Sonoko und Kazuha' },
+      { id: 'dc6-b', text: 'Ayumi, Genta und Mitsuhiko' },
+      { id: 'dc6-c', text: 'Heiji, Kid und Shinichi' },
+      { id: 'dc6-d', text: 'Gin, Vodka und Vermouth' },
+    ],
+    correctAnswerId: 'dc6-b',
+  },
+  {
+    id: 'dc7',
+    topicId: 'detective-conan',
+    text: 'Wer hat die Manga Serie Detektiv Conan gezeichnet?',
+    answers: [
+      { id: 'dc7-a', text: 'Eiichiro Oda' },
+      { id: 'dc7-b', text: 'Masashi Kishimoto' },
+      { id: 'dc7-c', text: 'Gosho Aoyama' },
+      { id: 'dc7-d', text: 'Akira Toriyama' },
+    ],
+    correctAnswerId: 'dc7-c',
+  },
+  {
+    id: 'dc8',
+    topicId: 'detective-conan',
+    text: 'Aus welcher Region Japans stammt Heiji Hattori, der „Detektiv des Westens“?',
+    answers: [
+      { id: 'dc8-a', text: 'Tokio' },
+      { id: 'dc8-b', text: 'Hokkaido' },
+      { id: 'dc8-c', text: 'Okinawa' },
+      { id: 'dc8-d', text: 'Osaka' },
+    ],
+    correctAnswerId: 'dc8-d',
+  },
+  {
+    id: 'dc9',
+    topicId: 'detective-conan',
+    text: 'Von welchen beiden Namen ist der Name „Conan Edogawa“ inspiriert?',
+    answers: [
+      { id: 'dc9-a', text: 'Arthur Conan Doyle und Edogawa Ranpo' },
+      { id: 'dc9-b', text: 'Agatha Christie und Edgar Allan Poe' },
+      { id: 'dc9-c', text: 'Sherlock Holmes und Hercule Poirot' },
+      { id: 'dc9-d', text: 'Maurice Leblanc und Jules Verne' },
+    ],
+    correctAnswerId: 'dc9-a',
+  },
+  {
+    id: 'dc10',
+    topicId: 'detective-conan',
+    text: 'Welchen Codenamen trägt Shiho Miyano in der Schwarzen Organisation?',
+    answers: [
+      { id: 'dc10-a', text: 'Gin' },
+      { id: 'dc10-b', text: 'Sherry' },
+      { id: 'dc10-c', text: 'Bourbon' },
+      { id: 'dc10-d', text: 'Vodka' },
+    ],
+    correctAnswerId: 'dc10-b',
+  },
+];
+
 export const exampleQuestion: Question = {
   id: 'gym-example',
   topicId: 'gym',
