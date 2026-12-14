@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.2.0...v1.3.0) (2026-12-14)
+
+
+### Features
+
+* add 10 Lana Del Rey questions ([f173312](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/f1733125cf664b6319fea55995bb8455d96d7874))
+* add ESLint and check formatting in CI ([ebf906d](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/ebf906d0f5fb91a571c3d5a8f894930cf390e449))
+* add ESLint and check formatting in CI ([010ef6b](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/010ef6ba6ce37e65addbdc68c2e66ea0c3a8d083))
+* **docker:** add multi-stage dockerfile for frontend ([8b1d151](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/8b1d151bf62de5e5cce71a5efc9a36f4370746a2))
+* **terraform:** add aws infrastructure and bootstrap workflow ([89c8f0a](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/89c8f0af1f4c2788af392d7785eb0fc32e27aa8a))
+* **terraform:** add aws infrastructure and bootstrap workflow ([dfe46db](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/dfe46dbce1208aeb4218bed79820f014eb1c81fa))
+
 ## [1.2.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.1.0...v1.2.0) (2026-11-30)
 
 
