@@ -3,7 +3,7 @@ import {
   excludedLanaSongs,
   type CatalogSong,
   type ExcludedSong,
-} from './lanaSongs';
+} from './lanaSongs.ts';
 
 export type SongMatchResult =
   | { status: 'empty' }
