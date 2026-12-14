@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.3.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.2.0...v1.3.0) (2026-12-14)
+
+
+### Features
+
+* add 10 Lana Del Rey questions ([f173312](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/f1733125cf664b6319fea55995bb8455d96d7874))
+* add ESLint and check formatting in CI ([ebf906d](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/ebf906d0f5fb91a571c3d5a8f894930cf390e449))
+* add ESLint and check formatting in CI ([010ef6b](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/010ef6ba6ce37e65addbdc68c2e66ea0c3a8d083))
+* **docker:** add multi-stage dockerfile for frontend ([8b1d151](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/8b1d151bf62de5e5cce71a5efc9a36f4370746a2))
+* **kamal:** configure kamal deployment and service label ([ce4f268](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/ce4f26835e7c4aaf375ad9b307a90262ef2d5044))
+* **kamal:** configure kamal deployment and service label ([608ea81](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/608ea81e32637d42bcaa3350e6cceba90f80512e))
+* **quiz:** add 10 photography questions ([00ea4f3](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/00ea4f3069ee912a979b30b8271954f0a31c0756))
+* **quiz:** add 10 photography questions ([1655644](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/16556441e47d7e9739e85842eb57b7a160e49de8)), closes [#20](https://github.com/leander-bbzbl/M324-Gruppe-2/issues/20)
+* **quiz:** add hypixel quiz component ([3a1d42d](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/3a1d42dfa604fac6c6e45173de1ca6239e1cef05))
+* **quiz:** add hypixel quiz component ([e590d0b](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/e590d0b76e1ab3265a6414daf06be89556b17fcc))
+* restyle the frontend with a blue design and a meme poster to ma… ([504c122](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/504c12258ddc14f1c138e706b9525a05c1838f4b))
+* restyle the frontend with a blue design and a meme poster to make it more fitting to the theme of larp ([18aef1a](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/18aef1a9c8965a49342aa5db4aacdfa1c2573ad9))
+* **terraform:** add aws infrastructure and bootstrap workflow ([89c8f0a](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/89c8f0af1f4c2788af392d7785eb0fc32e27aa8a))
+* **terraform:** add aws infrastructure and bootstrap workflow ([dfe46db](https://github.com/leander-bbzbl/M324-Gruppe-2/commit/dfe46dbce1208aeb4218bed79820f014eb1c81fa))
+
 ## [1.2.0](https://github.com/leander-bbzbl/M324-Gruppe-2/compare/v1.1.0...v1.2.0) (2026-11-30)
 
 
