@@ -8,6 +8,7 @@ COPY app/frontend/ ./
 RUN npm run build
 
 FROM nginx:1.27-alpine AS runtime
+LABEL service="myapp"
 COPY --from=build /app/frontend/dist /usr/share/nginx/html
 
 EXPOSE 80
