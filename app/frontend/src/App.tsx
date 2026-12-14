@@ -24,15 +24,15 @@ function App() {
     );
   }
 
-    if (page === 'questions' && conanSelected) {
-        return (
-            <ConanQuiz
-                onBack={() => {
-                    setPage('start');
-                }}
-            />
-        );
-    }
+  if (page === 'questions' && conanSelected) {
+    return (
+      <ConanQuiz
+        onBack={() => {
+          setPage('start');
+        }}
+      />
+    );
+  }
 
   if (page === 'questions' && hypixelSelected) {
     return <HypixelQuiz onBack={() => setPage('start')} />;
